@@ -81,7 +81,7 @@ func (s *NewCustomerService) updateCustomerById(c *gin.Context) (int, *models.Cu
 
 	id, err := strconv.ParseUint(idParam, 10, 64)
 	if err != nil {
-
+		// deneme
 		return http.StatusBadRequest, nil, fmt.Errorf("Invalid ID : %s", idParam)
 	}
 
